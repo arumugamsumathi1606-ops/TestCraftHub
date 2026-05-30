@@ -1,0 +1,4 @@
+com\testcrafthub\hooks\Hooks.class
+com\testcrafthub\stepdefinitions\LoginSteps.class
+com\testcrafthub\pages\LoginPage.class
+com\testcrafthub\runner\TestRunner.class
